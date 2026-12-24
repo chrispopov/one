@@ -1,6 +1,6 @@
 #EXTM3U url-tvg="http://epg.one/epg2.xml.gz"
-#EXTINF:-1, Первый канал
-https://flussonic.mkpnet.ru/tv-4f9598ab5f91dca4/video.m3u8
+#EXTINF:-1, Первый канал HD
+https://flussonic.mkpnet.ru/tv-6627128383f0f7a9/video.m3u8
 #EXTINF:-1, Россия 1 HD
 https://stream.smotrim.ru/hls2/russia_hd/playlist_6.m3u8
 #EXTINF:-1, Матч ТВ
@@ -40,4 +40,8 @@ https://flussonic.mkpnet.ru/tv-b77844e8f83e4ec3/video.m3u8
 #EXTINF:-1, Муз-ТВ
 https://flussonic.mkpnet.ru/tv-4a4cb3e0aac082c9/video.m3u8
 #EXTINF:-1, Первый канал HD
-https://flussonic.mkpnet.ru/tv-6627128383f0f7a9/video.m3u8
+http://tv.ttk.mx:9093
+#EXTINF:-1, Россия 1 HD
+https://flussonic.mkpnet.ru/tv-7e4f54f1923e680b/video.m3u8
+#EXTINF:-1, НТВ HD
+http://tv.ttk.mx:9127
